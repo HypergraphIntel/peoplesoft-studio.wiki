@@ -1,10 +1,14 @@
+**# DEVELOPER.md**
 
-## Project Overview
+**## Project Overview**
 
 `peoplesoft-studio` is a VS Code extension and supporting reverse-engineering toolkit for PeopleSoft PeopleCode.
 
 
-## Status
+
+
+
+**## Status**
 
 Early. The foundation is in place and builds: connection management, a provider
 
@@ -16,8 +20,7 @@ record editor. Most write paths and all the visual designers are still ahead —
 
 see [docs/ROADMAP.md](docs/ROADMAP.md).
 
-
-## The PeopleCode problem
+**## The PeopleCode problem**
 
 Oracle does not document how PeopleCode is stored. It is not source text: it is
 
@@ -51,8 +54,7 @@ Until the table is calibrated against a real database, read PeopleCode from a
 
 project export, where App Designer has already written plain source.
 
-
-## Getting started
+**## Getting started**
 
 ```bash
 
@@ -82,8 +84,7 @@ For a database connection, the password is requested on first connect and kept
 
 in the OS secret store. It is never written to `settings.json`.
 
-
-## Layout
+**## Layout**
 
 | Path | What lives there |
 
@@ -103,7 +104,7 @@ in the OS secret store. It is never written to `settings.json`.
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for why it is shaped this way.
 
-## The update loop
+**## The update loop**
 
 ```bash
 
@@ -125,7 +126,7 @@ For tighter iteration, skip packaging entirely: `npm run watch` and then F5,
 
 which opens an Extension Development Host running straight from `dist/`.
 
-### What `npm run smoke` covers
+**### What `npm run smoke` covers**
 
 It loads the bundled extension against a stub `vscode` module
 

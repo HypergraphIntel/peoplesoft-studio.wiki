@@ -1,14 +1,11 @@
 # DEVELOPER.md
 
-**## Project Overview**
+## Project Overview
 
-\`peoplesoft-studio\` is a VS Code extension and supporting reverse-engineering toolkit for PeopleSoft PeopleCode.
-
-
+`peoplesoft-studio` is a VS Code extension and supporting reverse-engineering toolkit for PeopleSoft PeopleCode.
 
 
-
-**## Status**
+## Status
 
 Early. The foundation is in place and builds: connection management, a provider
 
@@ -20,7 +17,8 @@ record editor. Most write paths and all the visual designers are still ahead —
 
 see [docs/ROADMAP.md]\(docs/ROADMAP.md).
 
-**## The PeopleCode problem**
+
+## The PeopleCode problem
 
 Oracle does not document how PeopleCode is stored. It is not source text: it is
 

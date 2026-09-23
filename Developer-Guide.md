@@ -1,4 +1,4 @@
-**# DEVELOPER.md**
+# DEVELOPER.md
 
 **## Project Overview**
 
